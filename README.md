@@ -33,3 +33,44 @@ whatsapp_chat.zip
     ├── whatsapp_chat.php
     ├── hooks.php
     └── countries.php
+```
+
+---
+
+## Installation & Setup in WHMCS
+
+### Step 1: Upload and Extract `whatsapp_chat.zip`
+
+1. Download **`whatsapp_chat.zip`** from this repository.
+2. Open your hosting control panel (**cPanel File Manager**, **Plesk**, or **FTP/SFTP**) and navigate to your WHMCS addon modules folder:
+   ```text
+   /path/to/whmcs/modules/addons/
+   ```
+3. Upload **`whatsapp_chat.zip`** into `/modules/addons/` and extract it.
+4. Verify that the extracted files sit directly inside `/modules/addons/whatsapp_chat/` (and not nested inside an extra subfolder):
+   ```text
+   /path/to/whmcs/modules/addons/whatsapp_chat/whatsapp_chat.php
+   /path/to/whmcs/modules/addons/whatsapp_chat/hooks.php
+   /path/to/whmcs/modules/addons/whatsapp_chat/countries.php
+   ```
+   *(Optional: Delete `whatsapp_chat.zip` after extracting.)*
+
+### Step 2: Activate the Addon in WHMCS Admin
+
+1. Log in to your **WHMCS Admin Area**.
+2. Click the **Wrench icon (System Settings)** in the top-right navigation bar (or **Setup** on older admin themes) and select **Addon Modules**.
+3. Scroll down to find **Whatsapp Chat** in the list of available addon modules.
+4. Click the green **Activate** button next to **Whatsapp Chat**.
+5. Once activated, click **Configure** next to **Whatsapp Chat**.
+6. Under **Access Control**, tick the **Admin Role Groups** (e.g., `Full Administrator`) permitted to view and edit the addon settings, then click **Save Changes**.
+
+### Step 3: Configure Your WhatsApp Number & Widget Style
+
+1. In the **WHMCS Admin Area**, open the top navigation menu and go to **Addons** → **Whatsapp Chat**.
+2. Fill in your settings:
+   - **Enable Chat Widget:** Tick the checkbox to display the widget across all Client Area pages.
+   - **Country Dialing Code:** Select your country code from the dropdown (e.g., `South Africa (+27)`).
+   - **WhatsApp Phone Number:** Enter your local WhatsApp number without the country code (any leading `0` is stripped automatically).
+   - **Chat Bubble Color:** Pick or paste a hex code for the floating circular button and minimized bar (default: `#25D366`).
+   - **Popup Header & Button Color:** Pick or paste a hex code for the popup header and **Start WhatsApp Chat** button, or click **Match Bubble**.
+   -
