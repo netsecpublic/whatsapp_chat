@@ -73,4 +73,23 @@ whatsapp_chat.zip
    - **WhatsApp Phone Number:** Enter your local WhatsApp number without the country code (any leading `0` is stripped automatically).
    - **Chat Bubble Color:** Pick or paste a hex code for the floating circular button and minimized bar (default: `#25D366`).
    - **Popup Header & Button Color:** Pick or paste a hex code for the popup header and **Start WhatsApp Chat** button, or click **Match Bubble**.
-   -
+   - **Popup Window Body Color:** Pick or paste a hex code for the inner popup chat background (default: `#EFEAE2`).
+   - **Screen Position:** Choose `Bottom Right`, `Bottom Left`, `Bottom Center`, `Top Right`, `Top Left`, or `Top Center`.
+   - **Chat Window Title & Subtitle:** Customize the heading and response-time text shown at the top of the popup.
+   - **Welcome Greeting:** Edit the greeting message displayed above the form.
+   - **Minimized Bar Text:** Set the text shown on the compact pill when a user minimizes the bubble (default: `Live Support`).
+3. Click **Save Changes**.
+4. Open your **WHMCS Client Area** in a browser tab (hard-refresh with `Ctrl + F5` / `Cmd + Shift + R` if cached) to confirm the floating WhatsApp widget appears and opens cleanly.
+
+---
+
+## How It Works
+
+- **For Guests:** Clicking the WhatsApp bubble opens a pre-chat card asking for their name, email address, and question. Submitting opens WhatsApp Web or the WhatsApp app with a structured inquiry message.
+- **For Logged-In Clients:** The name and email inputs are automatically hidden and replaced with a confirmation badge showing their account name, email, and primary domain. They only need to type their question and click **Start WhatsApp Chat**.
+
+---
+
+## License
+
+Released under the MIT License. See [HostingBarn](https://hostingbarn.africa) for more WHMCS tools and hosting solutions.
